@@ -1,6 +1,6 @@
 # QR-kodgenerator
 
-Skriv in en hemsida (t.ex. `ns-dev.tech`) så skapas en QR-kod som leder dit.
+Skriv in en hemsida (t.ex. `www.`) så skapas en QR-kod som leder dit.
 `https://` läggs till automatiskt om det saknas.
 
 ## Kör
